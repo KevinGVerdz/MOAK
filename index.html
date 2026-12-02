@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Alitas MOAK | Alitas, boneles y tenders a domicilio</title>
+  <meta name="description" content="Alitas, boneles y tenders con papas y 10 salsas. Arma tu pedido y envíalo por WhatsApp.">
+  <meta property="og:title" content="Alitas MOAK">
+  <meta property="og:description" content="Alitas, boneles y tenders con papas y 10 salsas. Pide a domicilio por WhatsApp.">
+  <meta property="og:image" content="img/portada.png">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" type="image/png" href="img/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700&family=Lilita+One&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <a class="skip" href="#menu">Ir al menú</a>
+
+  <header class="top">
+    <a href="#inicio" class="top__brand">
+      <img src="img/logo.png" alt="" width="44" height="44">
+      <span>Alitas MOAK</span>
+    </a>
+    <nav class="top__nav" aria-label="Secciones">
+      <a href="#menu">Menú</a>
+      <a href="#salsas">Salsas</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <button class="top__cart" id="topCart" type="button">
+      Tu pedido <span class="count" id="cartCountTop">0</span>
+    </button>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="inicio">
+      <div class="hero__inner">
+        <div class="hero__text">
+          <h1>Alitas, boneles y tenders con papas.</h1>
+          <p class="hero__lead">Arma tu orden aquí, elige tus salsas y te llega el pedido listo en WhatsApp. Nosotros te lo llevamos.</p>
+          <div class="hero__actions">
+            <a class="btn btn--paper" href="#menu">Armar mi pedido</a>
+            <a class="hero__phone" data-wa href="#" target="_blank" rel="noopener">o escríbenos al <b>56 4584 4467</b></a>
+          </div>
+        </div>
+        <img class="hero__logo" src="img/logo.png" alt="Logo de Alitas MOAK: dos alitas con corona sobre papas" width="520" height="520">
+      </div>
+      <div class="stripe" id="heroStripe" aria-hidden="true"></div>
+    </section>
+
+    <!-- MENU -->
+    <section class="menu" id="menu" aria-labelledby="menuTitle">
+      <div class="wrap">
+        <div class="menu__head">
+          <h2 id="menuTitle">Menú</h2>
+          <p>Toca <span class="plus-ref" aria-hidden="true">+</span> para agregar. Puedes cambiar cantidades en tu pedido.</p>
+        </div>
+
+        <article class="box">
+          <div class="box__body">
+            <h3>Mega Box</h3>
+            <p>14 piezas: 8 boneles y 6 alitas, con papas a la francesa y un postre. Para compartir.</p>
+          </div>
+          <div class="box__buy">
+            <span class="box__price">$200</span>
+            <button class="add add--wide" type="button" data-add="megabox">Agregar Mega Box</button>
+          </div>
+        </article>
+
+        <div class="menu__cols">
+          <div>
+            <h3 class="menu__group">Con papas</h3>
+            <ul class="items" id="list-papas"></ul>
+          </div>
+          <div>
+            <h3 class="menu__group">Solos</h3>
+            <ul class="items" id="list-solos"></ul>
+            <h3 class="menu__group">Extras</h3>
+            <ul class="items" id="list-extras"></ul>
+          </div>
+        </div>
+
+        <details class="printed">
+          <summary>Ver el menú impreso</summary>
+          <img src="img/menu.webp" alt="Menú impreso de Alitas MOAK con precios y salsas" loading="lazy" width="1414" height="2000">
+        </details>
+      </div>
+    </section>
+
+    <!-- SALSAS -->
+    <section class="sauces" id="salsas" aria-labelledby="salsasTitle">
+      <div class="wrap">
+        <div class="sauces__head">
+          <h2 id="salsasTitle">Diez salsas</h2>
+          <p>Toca las que quieras y se anotan en tu pedido. Puedes combinar.</p>
+        </div>
+        <ul class="cups" id="cups"></ul>
+      </div>
+    </section>
+
+    <!-- COMO PEDIR -->
+    <section class="how" aria-labelledby="howTitle">
+      <div class="wrap">
+        <h2 id="howTitle">Cómo pedir</h2>
+        <ol class="steps">
+          <li><h3>Elige</h3><p>Agrega del menú lo que se te antoje.</p></li>
+          <li><h3>Anota</h3><p>Marca tus salsas y deja tu nombre y dirección.</p></li>
+          <li><h3>Envía</h3><p>El pedido se abre en WhatsApp. Lo mandas y te confirmamos.</p></li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <!-- CONTACTO -->
+  <footer class="foot" id="contacto">
+    <div class="stripe stripe--thin" aria-hidden="true"></div>
+    <div class="wrap foot__inner">
+      <div>
+        <h2>¿Dudas o pedido especial?</h2>
+        <p>Escríbenos directo y te contestamos.</p>
+      </div>
+      <ul class="foot__links">
+        <li><a data-wa href="#" target="_blank" rel="noopener"><small>WhatsApp</small>56 4584 4467</a></li>
+        <li><a data-fb href="#" target="_blank" rel="noopener"><small>Facebook</small>Alitas Moak</a></li>
+      </ul>
+    </div>
+    <p class="wrap foot__copy">© <span id="year"></span> Alitas MOAK</p>
+  </footer>
+
+  <!-- BARRA DE PEDIDO (móvil y escritorio) -->
+  <button class="bar" id="bar" type="button" hidden>
+    <span><span class="count" id="cartCount">0</span> en tu pedido</span>
+    <b id="barTotal">$0</b>
+    <span class="bar__go">Ver pedido</span>
+  </button>
+
+  <!-- COMANDA -->
+  <div class="sheet" id="sheet" hidden>
+    <div class="sheet__bg" data-close></div>
+    <aside class="ticket" role="dialog" aria-modal="true" aria-labelledby="ticketTitle">
+      <div class="stripe stripe--thin" aria-hidden="true"></div>
+      <div class="ticket__head">
+        <h2 id="ticketTitle">Tu pedido</h2>
+        <button class="ticket__x" type="button" data-close aria-label="Cerrar pedido">✕</button>
+      </div>
+
+      <ul class="lines" id="cartList"></ul>
+      <div class="empty" id="cartEmpty">
+        <p>Todavía no agregas nada.</p>
+        <a href="#menu" data-close>Ir al menú</a>
+      </div>
+
+      <fieldset class="field">
+        <legend>Salsas</legend>
+        <div class="chips" id="salsaChips"></div>
+      </fieldset>
+      <label class="field">Nombre
+        <input id="fName" type="text" autocomplete="name" placeholder="¿A nombre de quién?">
+      </label>
+      <label class="field">Dirección
+        <input id="fAddr" type="text" autocomplete="street-address" placeholder="Calle, número y colonia">
+      </label>
+      <label class="field">Notas
+        <input id="fNotes" type="text" placeholder="Ej. pago con $500">
+      </label>
+
+      <div class="ticket__total"><span>Total</span><strong id="cartTotal">$0</strong></div>
+      <p class="form-msg" id="formMsg" role="alert"></p>
+      <button class="btn btn--wa" id="sendOrder" type="button">Enviar pedido por WhatsApp</button>
+    </aside>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
